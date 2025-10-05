@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Estaria – Im Schatten der Runen</title>
+  <style>
+    /* Grundstil */
+    body {
+      margin: 0;
+      font-family: 'Georgia', serif;
+      color: #f5f5f5;
+      background: radial-gradient(#0a0a1a, #000);
+      overflow-x: hidden;
+    }
+
+    /* Sterne */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: url('https://i.ibb.co/fd0s4nF/stars.png') repeat;
+      animation: moveStars 200s linear infinite;
+      z-index: -1;
+      opacity: 0.7;
+    }
+
+    @keyframes moveStars {
+      0% {background-position: 0 0;}
+      100% {background-position: 10000px 10000px;}
+    }
+
+    header {
+      text-align: center;
+      padding: 100px 20px 60px 20px;
+      background: linear-gradient(180deg, rgba(0,0,0,0.6), rgba(0,0,0,0));
+    }
+
+    header h1 {
+      font-size: 4rem;
+      color: #ffd700;
+      margin-bottom: 10px;
+      text-shadow: 0 0 20px #ffdd55;
+    }
+
+    header p {
+      font-size: 1.5rem;
+      color: #ccc;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+      line-height: 1.8;
+    }
+
+    section {
+      margin-bottom: 60px;
+    }
+
+    h2 {
+      color: #ffcc00;
+      margin-bottom: 15px;
+      text-shadow: 0 0 5px #ffcc00;
+      font-size: 2rem;
+    }
+
+    p {
+      margin-bottom: 20px;
+      font-size: 1.15rem;
+    }
+
+    .star-glow {
+      display: inline-block;
+      color: #fffae0;
+      text-shadow: 0 0 8px #fff, 0 0 12px #ffdd55, 0 0 20px #ffcc00;
+      animation: pulse 2s infinite alternate;
+    }
+
+    @keyframes pulse {
+      0% {text-shadow: 0 0 8px #fff, 0 0 12px #ffdd55, 0 0 20px #ffcc00;}
+      100% {text-shadow: 0 0 15px #fff, 0 0 25px #ffdd55, 0 0 40px #ffcc00;}
+    }
+
+    form input[type="email"] {
+      padding: 10px;
+      font-size: 1rem;
+      border: none;
+      border-radius: 5px;
+      margin-right: 10px;
+    }
+
+    form button {
+      padding: 10px 20px;
+      font-size: 1rem;
+      border: none;
+      border-radius: 5px;
+      background: #ffd700;
+      color: #000;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    form button:hover {
+      background: #ffcc00;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: linear-gradient(180deg, rgba(0,0,0,0), #111);
+      color: #aaa;
+      font-size: 0.9rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px){
+      header h1 { font-size: 3rem; }
+      header p { font-size: 1.1rem; }
+      h2 { font-size: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Estaria</h1>
+    <p><span class="star-glow">Im Schatten der Runen</span> – Ein episches Fantasy-Abenteuer voller Licht, Magie und uralter Geheimnisse.</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Leseprobe</h2>
+      <p>„Seit Monden war kein Land mehr in Sicht…“</p>
+      <p>Die Welt von Estaria ist voller Geheimnisse, alter Magie und uralter Götter. Begleite <strong>Edylas</strong> auf einer Reise, die alles verändert – von der Geburt des Lichts über das Erwachen der Former bis zu den Sternen, die das Schicksal der Welt lenken.</p>
+    </section>
+
+    <section>
+      <h2>Über den Autor</h2>
+      <p>Hier kannst du dich vorstellen, erzählen, wie Estaria entstand und was dich inspiriert hat. Zeige den Lesern, dass sie eine Geschichte betreten, die Herz, Verstand und Fantasie anspricht.</p>
+    </section>
+
+    <section>
+      <h2>Kontakt / Newsletter</h2>
+      <p>Trage dich ein, um Updates zu Band 1 und der Trilogie zu erhalten:</p>
+      <form>
+        <input type="email" placeholder="Deine Email" required>
+        <button type="submit">Abonnieren</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Estaria – Alle Rechte vorbehalten.</p>
+  </footer>
+
+</body>
+</html>
